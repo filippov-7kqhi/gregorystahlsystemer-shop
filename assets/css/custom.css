@@ -1,0 +1,181 @@
+/* GREGORY STAHL SYSTEMER – supplerende stiler (Tailwind CDN dekker resten) */
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+html.dialog-open {
+  overflow: hidden;
+}
+
+/* Fokus */
+:focus-visible {
+  outline: 3px solid #1D7F74;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+.on-dark :focus-visible {
+  outline-color: #7FDBD0;
+}
+main:focus,
+section:focus {
+  outline: none;
+}
+
+/* Hero-bakgrunn */
+.hero-bg {
+  background:
+    radial-gradient(60rem 32rem at 88% -12%, rgba(43, 179, 163, 0.22), transparent 60%),
+    radial-gradient(48rem 30rem at -12% 112%, rgba(31, 58, 95, 0.95), transparent 62%),
+    linear-gradient(160deg, #0F1720 0%, #13233A 55%, #0F1720 100%);
+}
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(245, 247, 250, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 247, 250, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+  -webkit-mask-image: radial-gradient(ellipse at 70% 40%, #000 25%, transparent 75%);
+  mask-image: radial-gradient(ellipse at 70% 40%, #000 25%, transparent 75%);
+}
+.flow-line {
+  stroke-dasharray: 4 8;
+  animation: flow 7s linear infinite;
+}
+@keyframes flow {
+  to { stroke-dashoffset: -120; }
+}
+
+/* Dialoger */
+.legal-dialog {
+  width: min(100% - 2rem, 44rem);
+  max-height: min(88vh, 52rem);
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 1rem;
+  background: #ffffff;
+  color: #0F1720;
+  box-shadow: 0 30px 80px -20px rgba(15, 23, 32, 0.55);
+  overflow: hidden;
+}
+.legal-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+.legal-dialog::backdrop {
+  background: rgba(15, 23, 32, 0.72);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+}
+.legal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid rgba(31, 58, 95, 0.12);
+  background: #F5F7FA;
+}
+.legal-content {
+  overflow-y: auto;
+  padding: 1.25rem 1.5rem 1.5rem;
+  -webkit-overflow-scrolling: touch;
+}
+.legal-foot {
+  display: flex;
+  justify-content: flex-end;
+  padding: 1rem 1.5rem;
+  border-top: 1px solid rgba(31, 58, 95, 0.12);
+}
+.legal-content h3 {
+  margin: 1.5rem 0 0.5rem;
+  font-family: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #0F1720;
+}
+.legal-content p,
+.legal-content li {
+  color: #3B4554;
+  line-height: 1.65;
+  font-size: 0.975rem;
+}
+.legal-content p + p {
+  margin-top: 0.75rem;
+}
+.legal-content ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+.legal-content li + li {
+  margin-top: 0.35rem;
+}
+.legal-content a {
+  color: #1D7F74;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.legal-content a:hover {
+  color: #1F3A5F;
+}
+.legal-content .legal-lead {
+  padding: 0.9rem 1rem;
+  border-left: 3px solid #2BB3A3;
+  border-radius: 0.5rem;
+  background: #E6F6F4;
+  color: #0F1720;
+  font-weight: 500;
+}
+.legal-content .legal-meta {
+  margin-top: 1.5rem;
+  font-size: 0.875rem;
+  color: #525C6B;
+}
+.dialog-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex: none;
+  border-radius: 0.6rem;
+  color: #0F1720;
+}
+.dialog-close:hover {
+  background: rgba(31, 58, 95, 0.08);
+}
+.dialog-done {
+  padding: 0.7rem 1.4rem;
+  border-radius: 0.75rem;
+  background: #1F3A5F;
+  color: #ffffff;
+  font-weight: 600;
+}
+.dialog-done:hover {
+  background: #172C48;
+}
+
+@media (min-width: 640px) {
+  .legal-head { padding: 1.4rem 2rem; }
+  .legal-content { padding: 1.5rem 2rem 2rem; }
+  .legal-foot { padding: 1rem 2rem; }
+}
+
+/* Redusert bevegelse */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .flow-line {
+    animation: none;
+  }
+}

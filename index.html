@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="nb-NO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GREGORY STAHL SYSTEMER – IT-rådgivning og drift av IT-systemer i Trondheim</title>
+  <meta name="description" content="GREGORY STAHL SYSTEMER er et enkeltpersonforetak i Trondheim med konsulenttjenester innen IT: IT-rådgivning, forvaltning og drift av IT-systemer, etter forespørsel.">
+  <link rel="canonical" href="https://gregorystahlsystemer.shop/">
+  <meta name="theme-color" content="#1F3A5F">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <meta property="og:site_name" content="GREGORY STAHL SYSTEMER">
+  <meta property="og:title" content="GREGORY STAHL SYSTEMER – IT-rådgivning og drift av IT-systemer i Trondheim">
+  <meta property="og:description" content="Konsulenttjenester innen IT fra Trondheim: rådgivning, forvaltning og drift av IT-systemer, etter forespørsel.">
+  <meta property="og:url" content="https://gregorystahlsystemer.shop/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="GREGORY STAHL SYSTEMER – IT-rådgivning og drift av IT-systemer i Trondheim">
+  <meta name="twitter:description" content="Konsulenttjenester innen IT fra Trondheim: rådgivning, forvaltning og drift av IT-systemer, etter forespørsel.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#1F3A5F', dark: '#172C48', soft: '#E8EEF5' },
+            accent: { DEFAULT: '#2BB3A3', light: '#7FDBD0', dark: '#1D7F74', soft: '#E6F6F4' },
+            ink: '#0F1720',
+            mist: '#F5F7FA',
+            muted: { DEFAULT: '#8A94A3', dark: '#525C6B' }
+          },
+          fontFamily: {
+            display: ['"Space Grotesk"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/custom.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": "https://gregorystahlsystemer.shop/#foretak",
+    "name": "GREGORY STAHL SYSTEMER",
+    "legalName": "GREGORY STAHL SYSTEMER",
+    "url": "https://gregorystahlsystemer.shop/",
+    "description": "Enkeltpersonforetak i Trondheim med konsulenttjenester innen IT: IT-rådgivning og forvaltning og drift av IT-systemer.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Trondheim",
+      "addressCountry": "NO"
+    },
+    "vatID": "NO937003455MVA",
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "Organisasjonsnummer (Enhetsregisteret)",
+      "value": "937003455"
+    },
+    "knowsAbout": ["IT-rådgivning", "Forvaltning av IT-systemer", "Drift av IT-systemer"]
+  }
+  </script>
+</head>
+<body class="bg-white font-sans text-ink antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-ink focus:px-4 focus:py-3 focus:text-white">Hopp til hovedinnholdet</a>
+
+  <!-- Navigasjon -->
+  <header class="sticky top-0 z-40 border-b border-brand/10 bg-white/90 backdrop-blur supports-[backdrop-filter]:bg-white/80">
+    <nav class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-6 lg:px-8" aria-label="Hovedmeny">
+      <a href="#top" class="group flex flex-col leading-none">
+        <span class="font-display text-[15px] font-bold tracking-[0.08em] text-ink sm:text-base">GREGORY STAHL</span>
+        <span class="mt-1 font-display text-[10.5px] font-semibold tracking-[0.46em] text-accent-dark sm:text-[11px]">SYSTEMER</span>
+      </a>
+
+      <ul class="hidden items-center gap-1 md:flex">
+        <li><a href="#om" class="rounded-lg px-3 py-2 text-sm font-medium text-muted-dark transition-colors hover:bg-mist hover:text-ink">Om foretaket</a></li>
+        <li><a href="#tjenester" class="rounded-lg px-3 py-2 text-sm font-medium text-muted-dark transition-colors hover:bg-mist hover:text-ink">Tjenester</a></li>
+        <li><a href="#slik-jobber-vi" class="rounded-lg px-3 py-2 text-sm font-medium text-muted-dark transition-colors hover:bg-mist hover:text-ink">Slik jobber vi</a></li>
+        <li><a href="#kontakt" class="ml-2 inline-flex items-center rounded-lg bg-brand px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-brand-dark">Skriv til oss</a></li>
+      </ul>
+
+      <button id="menu-toggle" type="button" class="inline-flex h-11 w-11 items-center justify-center rounded-lg text-ink hover:bg-mist md:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="Åpne meny">
+        <svg data-icon="open" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg data-icon="close" class="hidden h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </nav>
+
+    <div id="mobile-menu" class="border-t border-brand/10 bg-white md:hidden" hidden>
+      <ul class="mx-auto max-w-6xl space-y-1 px-5 py-4">
+        <li><a href="#om" class="block rounded-lg px-3 py-3 font-medium text-ink hover:bg-mist">Om foretaket</a></li>
+        <li><a href="#tjenester" class="block rounded-lg px-3 py-3 font-medium text-ink hover:bg-mist">Tjenester</a></li>
+        <li><a href="#slik-jobber-vi" class="block rounded-lg px-3 py-3 font-medium text-ink hover:bg-mist">Slik jobber vi</a></li>
+        <li class="pt-2"><a href="#kontakt" class="block rounded-lg bg-brand px-3 py-3 text-center font-semibold text-white hover:bg-brand-dark">Skriv til oss</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Hero -->
+    <section id="top" class="hero-bg on-dark relative scroll-mt-16 overflow-hidden text-white">
+      <div class="hero-grid pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="relative mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 sm:px-6 sm:py-20 lg:grid-cols-12 lg:gap-8 lg:px-8 lg:py-28">
+        <div class="lg:col-span-7">
+          <p class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs font-medium uppercase tracking-[0.14em] text-accent-light sm:text-[13px]">
+            <span class="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true"></span>
+            Konsulenttjenester innen IT · Trondheim
+          </p>
+          <h1 class="mt-6 font-display text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-[3.6rem]">
+            IT-rådgivning og drift av IT-systemer <span class="text-accent-light">– fra Trondheim</span>
+          </h1>
+          <p class="mt-6 max-w-xl text-lg leading-relaxed text-white/80">
+            GREGORY STAHL SYSTEMER tilbyr konsulenttjenester innen IT, og forvaltning og drift av IT-systemer. Innhold, omfang og vilkår avtales med deg etter forespørsel.
+          </p>
+          <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+            <a href="#kontakt" class="inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-6 py-3.5 font-semibold text-ink transition hover:bg-accent-light">
+              Kontakt oss
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#tjenester" class="inline-flex items-center justify-center rounded-xl border border-white/25 px-6 py-3.5 font-semibold text-white transition hover:border-white/50 hover:bg-white/5">
+              Se tjenestene
+            </a>
+          </div>
+          <p class="mt-8 text-sm text-white/60">Enkeltpersonforetak · Org.nr <span class="whitespace-nowrap">937 003 455 MVA</span></p>
+        </div>
+
+        <div class="lg:col-span-5">
+          <svg class="mx-auto w-full max-w-[18rem] sm:max-w-sm lg:max-w-md" viewBox="0 0 480 420" fill="none" role="img" aria-labelledby="hero-illu-title">
+            <title id="hero-illu-title">Illustrasjon: et sentralt system koblet til maskiner, sky, dokumentasjon og innstillinger</title>
+            <defs>
+              <linearGradient id="hubFill" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#2BB3A3"/>
+                <stop offset="1" stop-color="#1F3A5F"/>
+              </linearGradient>
+              <radialGradient id="heroGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="#2BB3A3" stop-opacity="0.28"/>
+                <stop offset="1" stop-color="#2BB3A3" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <circle cx="240" cy="210" r="200" fill="url(#heroGlow)"/>
+            <circle cx="240" cy="210" r="160" stroke="#8A94A3" stroke-opacity="0.28" stroke-dasharray="2 7"/>
+            <circle cx="240" cy="210" r="100" stroke="#8A94A3" stroke-opacity="0.18"/>
+
+            <g stroke="#2BB3A3" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round">
+              <path class="flow-line" d="M240 210 L100 92"/>
+              <path class="flow-line" d="M240 210 L384 86"/>
+              <path class="flow-line" d="M240 210 L84 304"/>
+              <path class="flow-line" d="M240 210 L398 312"/>
+              <path class="flow-line" d="M240 210 L240 372"/>
+            </g>
+
+            <!-- Sentral enhet -->
+            <rect x="186" y="156" width="108" height="108" rx="22" fill="url(#hubFill)"/>
+            <rect x="186.5" y="156.5" width="107" height="107" rx="21.5" stroke="#F5F7FA" stroke-opacity="0.25"/>
+            <g fill="#0F1720" fill-opacity="0.35">
+              <rect x="204" y="178" width="72" height="16" rx="4"/>
+              <rect x="204" y="202" width="72" height="16" rx="4"/>
+              <rect x="204" y="226" width="72" height="16" rx="4"/>
+            </g>
+            <g fill="#7FDBD0">
+              <circle cx="213" cy="186" r="3"/>
+              <circle cx="213" cy="210" r="3"/>
+              <circle cx="213" cy="234" r="3"/>
+            </g>
+            <g stroke="#F5F7FA" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round">
+              <path d="M226 186h38M226 210h30M226 234h34"/>
+            </g>
+
+            <!-- Bærbar maskin -->
+            <circle cx="100" cy="92" r="36" fill="#0F1720" stroke="#2BB3A3" stroke-opacity="0.6"/>
+            <g stroke="#F5F7FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="84" y="78" width="32" height="21" rx="2.5"/>
+              <path d="M78 106h44"/>
+            </g>
+
+            <!-- Sky -->
+            <circle cx="384" cy="86" r="36" fill="#0F1720" stroke="#2BB3A3" stroke-opacity="0.6"/>
+            <path d="M372 98h25a8 8 0 0 0 0-16 11 11 0 0 0-21-3 8.5 8.5 0 0 0-4 19z" stroke="#F5F7FA" stroke-width="2" stroke-linejoin="round"/>
+
+            <!-- Skjerm -->
+            <circle cx="84" cy="304" r="36" fill="#0F1720" stroke="#2BB3A3" stroke-opacity="0.6"/>
+            <g stroke="#F5F7FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="66" y="290" width="36" height="23" rx="2.5"/>
+              <path d="M84 313v7M76 320h16"/>
+            </g>
+
+            <!-- Dokumentasjon -->
+            <circle cx="398" cy="312" r="36" fill="#0F1720" stroke="#2BB3A3" stroke-opacity="0.6"/>
+            <g stroke="#F5F7FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M387 296h16l7 7v25h-23z"/>
+              <path d="M403 296v7h7M392 312h13M392 319h9"/>
+            </g>
+
+            <!-- Innstillinger -->
+            <circle cx="240" cy="372" r="34" fill="#0F1720" stroke="#2BB3A3" stroke-opacity="0.6"/>
+            <g stroke="#F5F7FA" stroke-width="2" stroke-linecap="round">
+              <circle cx="240" cy="372" r="6"/>
+              <path d="M240 356v5M240 383v5M224 372h5M251 372h5M228.7 360.7l3.5 3.5M247.8 379.8l3.5 3.5M228.7 383.3l3.5-3.5M247.8 364.2l3.5-3.5"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Om foretaket -->
+    <section id="om" class="scroll-mt-16 bg-white py-20 sm:py-24" aria-labelledby="om-tittel">
+      <div class="mx-auto grid max-w-6xl gap-12 px-5 sm:px-6 lg:grid-cols-12 lg:gap-16 lg:px-8">
+        <div class="lg:col-span-7">
+          <p class="text-sm font-semibold uppercase tracking-[0.16em] text-accent-dark">Om foretaket</p>
+          <h2 id="om-tittel" class="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">Et IT-konsulentforetak med base i Trondheim</h2>
+          <div class="mt-6 space-y-5 text-lg leading-relaxed text-muted-dark">
+            <p>
+              GREGORY STAHL SYSTEMER er et enkeltpersonforetak med forretningsadresse i Trondheim. Foretaket ble registrert i Enhetsregisteret 20. januar 2026 med organisasjonsnummer <span class="whitespace-nowrap">937 003 455</span>, og er registrert i Merverdiavgiftsregisteret.
+            </p>
+            <p>
+              Virksomheten er konsulenttjenester innen IT: rådgivning om IT-løsninger, og forvaltning og drift av IT-systemer. Som enkeltpersonforetak har du dialogen direkte med innehaveren.
+            </p>
+            <p>
+              Hva et oppdrag skal omfatte, hvordan det gjennomføres og hva det koster, avtales med deg før arbeidet starter.
+            </p>
+          </div>
+        </div>
+
+        <aside class="lg:col-span-5" aria-labelledby="fakta-tittel">
+          <div class="rounded-2xl border border-brand/10 bg-mist p-6 sm:p-8">
+            <h3 id="fakta-tittel" class="font-display text-lg font-semibold text-ink">Fakta om foretaket</h3>
+            <dl class="mt-5 divide-y divide-brand/10 text-[15px]">
+              <div class="grid grid-cols-1 gap-1 py-3 sm:grid-cols-[9.5rem_1fr] sm:gap-4">
+                <dt class="text-muted-dark">Foretaksnavn</dt>
+                <dd class="font-medium text-ink">GREGORY STAHL SYSTEMER</dd>
+              </div>
+              <div class="grid grid-cols-1 gap-1 py-3 sm:grid-cols-[9.5rem_1fr] sm:gap-4">
+                <dt class="text-muted-dark">Organisasjonsform</dt>
+                <dd class="font-medium text-ink">Enkeltpersonforetak (ENK)</dd>
+              </div>
+              <div class="grid grid-cols-1 gap-1 py-3 sm:grid-cols-[9.5rem_1fr] sm:gap-4">
+                <dt class="text-muted-dark">Org.nr</dt>
+                <dd class="font-medium text-ink"><span class="whitespace-nowrap">937 003 455 MVA</span></dd>
+              </div>
+              <div class="grid grid-cols-1 gap-1 py-3 sm:grid-cols-[9.5rem_1fr] sm:gap-4">
+                <dt class="text-muted-dark">Registrert</dt>
+                <dd class="font-medium text-ink">20. januar 2026 (Enhetsregisteret)</dd>
+              </div>
+              <div class="grid grid-cols-1 gap-1 py-3 sm:grid-cols-[9.5rem_1fr] sm:gap-4">
+                <dt class="text-muted-dark">Bransje</dt>
+                <dd class="font-medium text-ink">NACE 62.200 – IT-konsulentvirksomhet og forvaltning og drift av IT-systemer</dd>
+              </div>
+              <div class="grid grid-cols-1 gap-1 py-3 sm:grid-cols-[9.5rem_1fr] sm:gap-4">
+                <dt class="text-muted-dark">Sted</dt>
+                <dd class="font-medium text-ink">Trondheim</dd>
+              </div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Tjenester -->
+    <section id="tjenester" class="scroll-mt-16 bg-mist py-20 sm:py-24" aria-labelledby="tjenester-tittel">
+      <div class="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="text-sm font-semibold uppercase tracking-[0.16em] text-accent-dark">Tjenester</p>
+          <h2 id="tjenester-tittel" class="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">Rådgivning, forvaltning og drift</h2>
+          <p class="mt-5 text-lg leading-relaxed text-muted-dark">Tre områder innen IT. Hva som er aktuelt for deg, avklarer vi sammen når du tar kontakt.</p>
+        </div>
+
+        <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="flex flex-col rounded-2xl border border-brand/10 bg-white p-7 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand text-accent-light">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 18h6M10 21h4"/>
+                <path d="M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.1v.1h5v-.1c0-.8.4-1.6 1.1-2.1A6 6 0 0 0 12 3z"/>
+                <path d="M12 7v3l1.5 1.5"/>
+              </svg>
+            </div>
+            <h3 class="mt-6 font-display text-xl font-semibold text-ink">IT-rådgivning</h3>
+            <p class="mt-3 leading-relaxed text-muted-dark">Råd om IT-valg, systemer og løsninger for virksomheten. Vi ser på hvordan oppsettet fungerer i dag, hva du trenger, og hvilke muligheter som finnes.</p>
+            <ul class="mt-6 space-y-2.5 text-[15px] text-ink">
+              <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-accent" aria-hidden="true"></span>Gjennomgang av dagens IT-oppsett</li>
+              <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-accent" aria-hidden="true"></span>Vurdering av systemer og løsninger</li>
+              <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-accent" aria-hidden="true"></span>Råd før endringer og nye anskaffelser</li>
+            </ul>
+          </article>
+
+          <article class="flex flex-col rounded-2xl border border-brand/10 bg-white p-7 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand text-accent-light">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/>
+                <circle cx="15" cy="6" r="2"/>
+                <circle cx="9" cy="12" r="2"/>
+                <circle cx="17" cy="18" r="2"/>
+              </svg>
+            </div>
+            <h3 class="mt-6 font-display text-xl font-semibold text-ink">Forvaltning av IT-systemer</h3>
+            <p class="mt-3 leading-relaxed text-muted-dark">Løpende forvaltning av systemene du allerede har, slik at de holdes oppdatert, oversiktlige og dokumentert.</p>
+            <ul class="mt-6 space-y-2.5 text-[15px] text-ink">
+              <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-accent" aria-hidden="true"></span>Brukere og tilganger</li>
+              <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-accent" aria-hidden="true"></span>Oppdateringer og endringer</li>
+              <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-accent" aria-hidden="true"></span>Dokumentasjon av oppsettet</li>
+            </ul>
+          </article>
+
+          <article class="flex flex-col sm:col-span-2 lg:col-span-1 rounded-2xl border border-brand/10 bg-white p-7 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand text-accent-light">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="7" rx="2"/>
+                <rect x="3" y="13" width="18" height="7" rx="2"/>
+                <path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6"/>
+              </svg>
+            </div>
+            <h3 class="mt-6 font-display text-xl font-semibold text-ink">Drift av IT-systemer</h3>
+            <p class="mt-3 leading-relaxed text-muted-dark">Daglig drift og oppfølging av IT-systemene, med mål om at de skal fungere stabilt i hverdagen.</p>
+            <ul class="mt-6 space-y-2.5 text-[15px] text-ink">
+              <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-accent" aria-hidden="true"></span>Løpende oppfølging av systemene</li>
+              <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-accent" aria-hidden="true"></span>Planlagt vedlikehold</li>
+              <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-accent" aria-hidden="true"></span>Feilsøking når noe ikke virker</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="mt-10 flex flex-col items-start justify-between gap-5 rounded-2xl bg-brand p-7 text-white sm:flex-row sm:items-center sm:p-8 on-dark">
+          <p class="max-w-2xl leading-relaxed text-white/85"><span class="font-semibold text-white">Usikker på hva du trenger?</span> Beskriv situasjonen i en henvendelse, så avklarer vi sammen hva som er aktuelt.</p>
+          <a href="#kontakt" class="inline-flex flex-none items-center gap-2 rounded-xl bg-accent px-5 py-3 font-semibold text-ink transition hover:bg-accent-light">
+            Skriv til oss
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slik jobber vi / fakta -->
+    <section id="slik-jobber-vi" class="scroll-mt-16 bg-white py-20 sm:py-24" aria-labelledby="slik-tittel">
+      <div class="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="text-sm font-semibold uppercase tracking-[0.16em] text-accent-dark">Slik jobber vi</p>
+          <h2 id="slik-tittel" class="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">Hvert oppdrag avtales ut fra behovet ditt</h2>
+          <p class="mt-5 text-lg leading-relaxed text-muted-dark">Ingen faste pakker. Du beskriver hva du trenger, og vi blir enige om innhold, omfang og vilkår før noe settes i gang.</p>
+        </div>
+
+        <ol class="mt-12 grid gap-6 md:grid-cols-3">
+          <li class="relative rounded-2xl border border-brand/10 p-7">
+            <span class="font-display text-sm font-bold tracking-[0.2em] text-accent-dark">01</span>
+            <h3 class="mt-3 font-display text-lg font-semibold text-ink">Du tar kontakt</h3>
+            <p class="mt-2 leading-relaxed text-muted-dark">Skriv til oss og beskriv kort hva du trenger hjelp med, og hvordan vi kan nå deg.</p>
+          </li>
+          <li class="relative rounded-2xl border border-brand/10 p-7">
+            <span class="font-display text-sm font-bold tracking-[0.2em] text-accent-dark">02</span>
+            <h3 class="mt-3 font-display text-lg font-semibold text-ink">Vi avklarer behovet</h3>
+            <p class="mt-2 leading-relaxed text-muted-dark">Vi går gjennom hva oppdraget skal omfatte, og blir enige om innhold, omfang og vilkår.</p>
+          </li>
+          <li class="relative rounded-2xl border border-brand/10 p-7">
+            <span class="font-display text-sm font-bold tracking-[0.2em] text-accent-dark">03</span>
+            <h3 class="mt-3 font-display text-lg font-semibold text-ink">Arbeidet utføres</h3>
+            <p class="mt-2 leading-relaxed text-muted-dark">Rådgivning, forvaltning eller drift gjennomføres slik det er avtalt med deg.</p>
+          </li>
+        </ol>
+
+        <div class="mt-16 grid gap-px overflow-hidden rounded-2xl border border-brand/10 bg-brand/10 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="bg-mist p-7">
+            <svg class="h-7 w-7 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            <h3 class="mt-4 font-display font-semibold text-ink">Base i Trondheim</h3>
+            <p class="mt-2 text-[15px] leading-relaxed text-muted-dark">Forretningsadressen er i Trondheim. Hvor arbeidet utføres, avtales i hvert oppdrag.</p>
+          </div>
+          <div class="bg-mist p-7">
+            <svg class="h-7 w-7 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 11h6M9 14h4"/></svg>
+            <h3 class="mt-4 font-display font-semibold text-ink">Direkte dialog</h3>
+            <p class="mt-2 text-[15px] leading-relaxed text-muted-dark">Som enkeltpersonforetak har du kontakt direkte med innehaveren.</p>
+          </div>
+          <div class="bg-mist p-7">
+            <svg class="h-7 w-7 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 12h6M10 16h4"/><path d="M4 7v14h3" opacity=".6"/></svg>
+            <h3 class="mt-4 font-display font-semibold text-ink">Etter forespørsel</h3>
+            <p class="mt-2 text-[15px] leading-relaxed text-muted-dark">Innhold, omfang og pris avklares med deg før arbeidet starter.</p>
+          </div>
+          <div class="bg-mist p-7">
+            <svg class="h-7 w-7 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.4 1.7-2 3-2s2.4.6 3 2M14 10h4M14 13h3"/></svg>
+            <h3 class="mt-4 font-display font-semibold text-ink">Registrert foretak</h3>
+            <p class="mt-2 text-[15px] leading-relaxed text-muted-dark">Org.nr <span class="whitespace-nowrap">937 003 455</span>, registrert i Enhetsregisteret og Merverdiavgiftsregisteret i 2026.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section id="kontakt" class="scroll-mt-16 bg-mist py-20 sm:py-24" aria-labelledby="kontakt-tittel">
+      <div class="mx-auto grid max-w-6xl gap-12 px-5 sm:px-6 lg:grid-cols-12 lg:gap-16 lg:px-8">
+        <div class="lg:col-span-6">
+          <p class="text-sm font-semibold uppercase tracking-[0.16em] text-accent-dark">Kontakt</p>
+          <h2 id="kontakt-tittel" class="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">Skriv til oss</h2>
+          <p class="mt-5 text-lg leading-relaxed text-muted-dark">Henvendelser tas imot per post. Send et brev til forretningsadressen, så kommer vi tilbake til deg.</p>
+
+          <h3 class="mt-10 font-display text-lg font-semibold text-ink">Ta gjerne med</h3>
+          <ul class="mt-4 space-y-3 text-ink">
+            <li class="flex gap-3">
+              <svg class="mt-0.5 h-5 w-5 flex-none text-accent-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+              Navnet ditt, og eventuelt navnet på virksomheten
+            </li>
+            <li class="flex gap-3">
+              <svg class="mt-0.5 h-5 w-5 flex-none text-accent-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+              En kort beskrivelse av hva du trenger hjelp med
+            </li>
+            <li class="flex gap-3">
+              <svg class="mt-0.5 h-5 w-5 flex-none text-accent-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+              Hvordan vi kan nå deg, for eksempel telefon eller e-post
+            </li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="rounded-2xl border border-brand/10 bg-white p-7 shadow-sm sm:p-9">
+            <div class="flex items-center gap-4">
+              <div class="flex h-12 w-12 flex-none items-center justify-center rounded-xl bg-brand text-accent-light">
+                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              </div>
+              <h3 class="font-display text-xl font-semibold text-ink">Forretningsadresse</h3>
+            </div>
+            <address id="postadresse" class="mt-6 text-lg not-italic leading-relaxed text-ink">
+              <span class="font-semibold">GREGORY STAHL SYSTEMER</span><br>
+              Julianus Holms veg 46<br>
+              7041 Trondheim<br>
+              Norge
+            </address>
+            <p class="mt-5 flex gap-2 rounded-xl bg-accent-soft px-4 py-3 text-[15px] text-ink">
+              <svg class="mt-0.5 h-5 w-5 flex-none text-accent-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
+              <span>Kun for post. Adressen er ikke åpen for besøk.</span>
+            </p>
+            <div class="mt-6 flex flex-wrap items-center gap-4">
+              <button id="copy-address" type="button" class="inline-flex items-center gap-2 rounded-xl border border-brand/20 px-5 py-3 font-semibold text-brand transition hover:border-brand hover:bg-brand-soft" data-copy="GREGORY STAHL SYSTEMER&#10;Julianus Holms veg 46&#10;7041 Trondheim&#10;Norge">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+                Kopier adressen
+              </button>
+              <p id="copy-status" class="text-sm text-muted-dark" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bunntekst -->
+  <footer class="on-dark bg-ink text-white/75">
+    <div class="mx-auto max-w-6xl px-5 py-14 sm:px-6 lg:px-8">
+      <div class="grid gap-10 md:grid-cols-3">
+        <div>
+          <a href="#top" class="inline-flex flex-col leading-none">
+            <span class="font-display text-base font-bold tracking-[0.08em] text-white">GREGORY STAHL</span>
+            <span class="mt-1 font-display text-[11px] font-semibold tracking-[0.46em] text-accent-light">SYSTEMER</span>
+          </a>
+          <p class="mt-5 max-w-xs text-[15px] leading-relaxed">Konsulenttjenester innen IT: rådgivning, forvaltning og drift av IT-systemer.</p>
+        </div>
+        <nav aria-label="Bunnmeny">
+          <h2 class="font-display text-sm font-semibold uppercase tracking-[0.14em] text-white">Innhold</h2>
+          <ul class="mt-4 space-y-2 text-[15px]">
+            <li><a href="#om" class="hover:text-white hover:underline">Om foretaket</a></li>
+            <li><a href="#tjenester" class="hover:text-white hover:underline">Tjenester</a></li>
+            <li><a href="#slik-jobber-vi" class="hover:text-white hover:underline">Slik jobber vi</a></li>
+            <li><a href="#kontakt" class="hover:text-white hover:underline">Skriv til oss</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="font-display text-sm font-semibold uppercase tracking-[0.14em] text-white">Forretningsadresse</h2>
+          <address class="mt-4 text-[15px] not-italic leading-relaxed">
+            Julianus Holms veg 46<br>
+            7041 Trondheim
+          </address>
+          <p class="mt-2 text-sm text-white/60">Kun for post, ikke åpen for besøk.</p>
+        </div>
+      </div>
+
+      <div class="mt-12 border-t border-white/10 pt-8 text-sm">
+        <p class="leading-relaxed text-white/80">GREGORY STAHL SYSTEMER – enkeltpersonforetak · Org.nr <span class="whitespace-nowrap">937 003 455 MVA</span> · Julianus Holms veg 46, 7041 Trondheim</p>
+        <div class="mt-4 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <p class="text-white/60">© <span data-year>2026</span> GREGORY STAHL SYSTEMER</p>
+          <div class="flex flex-wrap gap-x-6 gap-y-2">
+            <button type="button" class="text-white/80 underline-offset-4 hover:text-white hover:underline" data-open-dialog="dlg-juridisk">Juridisk informasjon</button>
+            <button type="button" class="text-white/80 underline-offset-4 hover:text-white hover:underline" data-open-dialog="dlg-personvern">Personvernerklæring</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Juridisk informasjon -->
+  <dialog id="dlg-juridisk" class="legal-dialog" aria-labelledby="dlg-juridisk-tittel">
+    <div class="legal-head">
+      <h2 id="dlg-juridisk-tittel" class="font-display text-xl font-bold text-ink sm:text-2xl">Juridisk informasjon</h2>
+      <button type="button" class="dialog-close" data-close-dialog aria-label="Lukk juridisk informasjon">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="legal-content">
+      <p class="legal-lead">GREGORY STAHL SYSTEMER – enkeltpersonforetak · Org.nr <span class="whitespace-nowrap">937 003 455 MVA</span> · Julianus Holms veg 46, 7041 Trondheim</p>
+
+      <h3>Opplysninger om foretaket</h3>
+      <ul>
+        <li>Foretaksnavn: GREGORY STAHL SYSTEMER</li>
+        <li>Organisasjonsform: enkeltpersonforetak</li>
+        <li>Organisasjonsnummer: 937 003 455 MVA</li>
+        <li>Registrert i Enhetsregisteret 20. januar 2026, og registrert i Merverdiavgiftsregisteret</li>
+        <li>Forretningsadresse: Julianus Holms veg 46, 7041 Trondheim. Adressen er kun for post og er ikke åpen for besøk.</li>
+        <li>Virksomhet: konsulenttjenester innen IT (NACE 62.200)</li>
+      </ul>
+      <p>Henvendelser sendes per post til forretningsadressen.</p>
+
+      <h3>Vilkår for bruk av nettstedet</h3>
+      <p>Nettstedet gir generell informasjon om GREGORY STAHL SYSTEMER og tjenestene foretaket tilbyr. Innholdet er ikke et bindende tilbud.</p>
+      <p>Det selges ingen varer eller tjenester via nettstedet. Oppdrag avtales direkte med foretaket, med egne avtalte vilkår.</p>
+      <p>Vi forsøker å holde informasjonen riktig og oppdatert, men kan ikke garantere at den alltid er fullstendig. Så langt loven tillater, er GREGORY STAHL SYSTEMER ikke ansvarlig for tap som skyldes bruk av nettstedet eller informasjonen på det.</p>
+      <p>Tekst og utforming på nettstedet tilhører GREGORY STAHL SYSTEMER og kan ikke gjenbrukes kommersielt uten samtykke.</p>
+      <p>Nettstedet kan lenke til andre nettsteder. Vi har ikke ansvar for innholdet på disse.</p>
+      <p>Norsk rett gjelder for bruk av nettstedet. Eventuelle tvister avgjøres av norske domstoler.</p>
+    </div>
+    <div class="legal-foot">
+      <button type="button" class="dialog-done" data-close-dialog>Lukk</button>
+    </div>
+  </dialog>
+
+  <!-- Personvernerklæring -->
+  <dialog id="dlg-personvern" class="legal-dialog" aria-labelledby="dlg-personvern-tittel">
+    <div class="legal-head">
+      <h2 id="dlg-personvern-tittel" class="font-display text-xl font-bold text-ink sm:text-2xl">Personvernerklæring</h2>
+      <button type="button" class="dialog-close" data-close-dialog aria-label="Lukk personvernerklæringen">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="legal-content">
+      <p class="legal-lead">Her forklarer vi hvordan personopplysninger behandles når du besøker nettstedet eller skriver til oss. Erklæringen bygger på personopplysningsloven og personvernforordningen (GDPR).</p>
+
+      <h3>Behandlingsansvarlig</h3>
+      <p>GREGORY STAHL SYSTEMER (enkeltpersonforetak), org.nr 937 003 455, Trondheim. Spørsmål om personvern sendes per post til forretningsadressen, som du finner under «Skriv til oss», nederst på siden og under Juridisk informasjon.</p>
+
+      <h3>Kort fortalt</h3>
+      <ul>
+        <li>Nettstedet bruker ikke informasjonskapsler (cookies).</li>
+        <li>Det brukes ingen analyseverktøy, annonser eller sporing.</li>
+        <li>Nettstedet har ikke kontaktskjema, og vi samler ikke inn personopplysninger via nettstedet.</li>
+      </ul>
+
+      <h3>Drift av nettstedet</h3>
+      <p>Nettstedet ligger på GitHub Pages, levert av GitHub, Inc. i USA. Når du besøker nettstedet, kan GitHub registrere IP-adressen din og andre tekniske opplysninger i serverlogger for å levere sidene og ivareta sikkerheten. Opplysningene kan derfor behandles i USA. Les mer i <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHubs personvernerklæring</a>.</p>
+
+      <h3>Eksterne ressurser</h3>
+      <p>Siden henter designrammeverket Tailwind CSS fra cdn.tailwindcss.com og skrifttyper fra Google Fonts (fonts.googleapis.com og fonts.gstatic.com). Nettleseren din kobler seg da direkte til disse tjenestene, som mottar IP-adressen din og tekniske opplysninger om nettleseren.</p>
+
+      <h3>Når du skriver til oss</h3>
+      <p>Sender du oss brev, bruker vi opplysningene du oppgir, som navn, kontaktopplysninger og innholdet i henvendelsen, bare til å svare deg og følge opp saken. Grunnlaget er vår berettigede interesse i å besvare henvendelser, eller tiltak før en eventuell avtale (GDPR artikkel 6 nr. 1 bokstav f og b). Opplysningene deles ikke med andre med mindre loven krever det, og de lagres ikke lenger enn nødvendig. Blir henvendelsen til et oppdrag, kan enkelte opplysninger måtte oppbevares etter bokføringsreglene.</p>
+
+      <h3>Dine rettigheter</h3>
+      <p>Du har rett til innsyn i opplysningene vi har om deg, og til å be om retting, sletting eller begrenset behandling. Du kan også protestere mot behandlingen og be om dataportabilitet der det gjelder. Send en skriftlig henvendelse til forretningsadressen.</p>
+
+      <h3>Klage</h3>
+      <p>Mener du at vi behandler personopplysninger i strid med regelverket, kan du klage til <a href="https://www.datatilsynet.no/" target="_blank" rel="noopener noreferrer">Datatilsynet</a>.</p>
+
+      <p class="legal-meta">Sist oppdatert: 14. desember 2026</p>
+    </div>
+    <div class="legal-foot">
+      <button type="button" class="dialog-done" data-close-dialog>Lukk</button>
+    </div>
+  </dialog>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
